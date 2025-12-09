@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АТУ | Алматы технологиялық университеті - MPI Платформасы</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atom-one-dark.min.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>АТУ MPI</h1>
+                        <p>Алматы технологиялық университеті</p>
+                        <p>Параллельдік есептеулер және бұлттық технологиялар</p>
+                    </div>
+                </div>
+                <nav class="nav">
+                    <a href="#home" class="nav-link active" data-section="home">
+                        <i class="fas fa-home"></i> Басты
+                    </a>
+                    <a href="#modules" class="nav-link" data-section="modules">
+                        <i class="fas fa-cubes"></i> Модульдер
+                    </a>
+                    <a href="#compiler" class="nav-link" data-section="compiler">
+                        <i class="fas fa-code"></i> Компилятор
+                    </a>
+                    <a href="#theory" class="nav-link" data-section="theory">
+                        <i class="fas fa-book"></i> Теория
+                    </a>
+                    <a href="#about" class="nav-link" data-section="about">
+                        <i class="fas fa-info-circle"></i> АТУ туралы
+                    </a>
+                </nav>
+                <div class="header-controls">
+                    <button class="btn btn-theme" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="btn btn-primary" id="loginBtn">
+                        <i class="fas fa-sign-in-alt"></i> Кіру
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="main-content">
+        <!-- Домашняя страница -->
+        <section id="home-section" class="section active">
+            <div class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Алматы технологиялық университетінің MPI платформасына қош келдіңіз!</h1>
+                        <p class="hero-subtitle">Параллельдік есептеулерді үйреніңіз, MPI бағдарламалауға үйреніңіз, практикалық тапсырмаларды орындаңыз</p>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-card">
+                                <div class="stat-number">60</div>
+                                <div class="stat-label">Тапсырмалар</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">6</div>
+                                <div class="stat-label">Модульдер</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">4</div>
+                                <div class="stat-label">Тілдер</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">24/7</div>
+                                <div class="stat-label">Қолжетімділік</div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary btn-lg" data-section="modules">
+                                <i class="fas fa-play"></i> Модульдерді бастау
+                            </button>
+                            <button class="btn btn-secondary btn-lg" data-section="compiler">
+                                <i class="fas fa-code"></i> Компилятор
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Быстрый старт -->
+            <div class="container">
+                <div class="quick-start">
+                    <h2 class="section-title">АТУ - Технологиялардың болашағы</h2>
+                    <p class="section-subtitle">Алматы технологиялық университеті - Қазақстанның алдыңғы қатарлы техникалық жоғары оқу орны</p>
+                    
+                    <div class="modules-grid">
+                        <div class="module-card">
+                            <div class="module-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <h3 class="module-title">Модуль 1: MPI негіздері</h3>
+                            <p class="module-desc">MPI бастау, процесстер, рангтер, негізгі операциялар</p>
+                            <div class="module-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 30%"></div>
+                                </div>
+                                <span class="progress-text">3/10 орындалды</span>
+                            </div>
+                            <button class="btn btn-outline" data-task="1" data-module="1">
+                                <i class="fas fa-play"></i> Бастау
+                            </button>
+                        </div>
+
+                        <div class="module-card">
+                            <div class="module-icon">
+                                <i class="fas fa-cubes"></i>
+                            </div>
+                            <h3 class="module-title">Модуль 2: Коллективті операциялар</h3>
+                            <p class="module-desc">MPI_Bcast, MPI_Scatter, MPI_Gather, MPI_Reduce</p>
+                            <div class="module-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 10%"></div>
+                                </div>
+                                <span class="progress-text">1/10 орындалды</span>
+                            </div>
+                            <button class="btn btn-outline" data-task="11" data-module="2">
+                                <i class="fas fa-play"></i> Бастау
+                            </button>
+                        </div>
+
+                        <div class="module-card">
+                            <div class="module-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <h3 class="module-title">Модуль 3: Күрделі коммуникация</h3>
+                            <p class="module-desc">MPI_Sendrecv, MPI_Scan, MPI_Alltoall операциялары</p>
+                            <div class="module-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                                <span class="progress-text">0/10 орындалды</span>
+                            </div>
+                            <button class="btn btn-outline" data-task="21" data-module="3">
+                                <i class="fas fa-play"></i> Бастау
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Последние задачи -->
+                <div class="recent-tasks">
+                    <h2 class="section-title">Алматы технологиялық университетінің курстары</h2>
+                    <div class="atu-courses">
+                        <div class="course-card">
+                            <h3><i class="fas fa-laptop-code"></i> Ақпараттық технологиялар</h3>
+                            <p>Программирование, алгоритмдер, деректер құрылымдары</p>
+                        </div>
+                        <div class="course-card">
+                            <h3><i class="fas fa-network-wired"></i> Компьютерлік инженерия</h3>
+                            <p>Желілер, киберқауіпсіздік, бұлттық технологиялар</p>
+                        </div>
+                        <div class="course-card">
+                            <h3><i class="fas fa-robot"></i> Жасанды интеллект</h3>
+                            <p>Машиналық оқыту, нейрондық желілер, деректер талдау</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Модули -->
+        <section id="modules-section" class="section">
+            <div class="container">
+                <div class="modules-header">
+                    <h2 class="section-title">Алматы технологиялық университеті - MPI Модульдері</h2>
+                    <p class="section-subtitle">6 модуль, 60 тапсырма - параллельдік есептеулер курсы</p>
+                </div>
+
+                <div class="module-tabs" id="moduleTabs">
+                    <!-- Вкладки будут созданы через JavaScript -->
+                </div>
+
+                <div class="module-content" id="moduleContent">
+                    <!-- Содержимое модулей будет загружено через JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Компилятор -->
+        <section id="compiler-section" class="section">
+            <div class="container">
+                <h2 class="section-title">MPI Онлайн Компилятор</h2>
+                <p class="section-subtitle">MPI бағдарламалау үшін онлайн өңдеуші</p>
+                
+                <div class="compiler-container">
+                    <div class="compiler-controls">
+                        <div class="control-group">
+                            <label for="languageSelect">Тіл:</label>
+                            <select id="languageSelect" class="form-control">
+                                <option value="c">C</option>
+                                <option value="cpp">C++</option>
+                                <option value="python">Python</option>
+                                <option value="java">Java</option>
+                            </select>
+                        </div>
+                        
+                        <div class="control-group">
+                            <label for="processCount">Процессер саны:</label>
+                            <input type="number" id="processCount" class="form-control" value="4" min="1" max="16">
+                        </div>
+                        
+                        <div class="control-group">
+                            <label for="compilerOptions">Опциялар:</label>
+                            <input type="text" id="compilerOptions" class="form-control" value="-O2">
+                        </div>
+                    </div>
+
+                    <div class="code-editor-container">
+                        <div class="editor-header">
+                            <span>MPI код өңдеушісі</span>
+                            <div class="editor-tools">
+                                <button class="btn btn-sm" id="formatCode">
+                                    <i class="fas fa-indent"></i> Форматтау
+                                </button>
+                                <button class="btn btn-sm" id="clearCode">
+                                    <i class="fas fa-trash"></i> Тазалау
+                                </button>
+                            </div>
+                        </div>
+                        <textarea id="codeEditor" class="code-editor" spellcheck="false">#include "mpi.h"
+#include &lt;stdio.h&gt;
+
+int main(int argc, char *argv[]) {
+    int rank, size;
+    
+    MPI_Init(&argc, &argv);
+    MPI_Comm_rank(MPI_COMM_WORLD, &rank);
+    MPI_Comm_size(MPI_COMM_WORLD, &size);
+    
+    printf("Process %d of %d\n", rank, size);
+    
+    if (rank == 0) {
+        printf("\n=== MPI Parallel Computing ===\n");
+        printf("Total processes: %d\n", size);
+    }
+    
+    MPI_Finalize();
+    return 0;
+}</textarea>
+                    </div>
+
+                    <div class="compiler-actions">
+                        <button class="btn btn-primary btn-lg" id="runCode">
+                            <i class="fas fa-play"></i> Кодты іске қосу
+                        </button>
+                        <button class="btn btn-secondary" id="compileCode">
+                            <i class="fas fa-cog"></i> Синтаксисті тексеру
+                        </button>
+                        <button class="btn btn-success" id="saveCode">
+                            <i class="fas fa-save"></i> Сақтау
+                        </button>
+                        <button class="btn btn-outline" id="loadExample">
+                            <i class="fas fa-download"></i> Мысал жүктеу
+                        </button>
+                    </div>
+
+                    <div class="output-container">
+                        <div class="output-header">
+                            <span><i class="fas fa-terminal"></i> Нәтиже</span>
+                            <button class="btn btn-sm" id="clearOutput">
+                                <i class="fas fa-trash"></i> Тазалау
+                            </button>
+                        </div>
+                        <div id="compilerOutput" class="output-content">
+                            <div class="output-placeholder">
+                                <i class="fas fa-terminal"></i>
+                                <p>MPI код нәтижесі осы жерде пайда болады</p>
+                                <p>Компиляция нәтижелері мен жаңылғандар...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Теория -->
+        <section id="theory-section" class="section">
+            <div class="container">
+                <h2 class="section-title">MPI Теориясы</h2>
+                <p class="section-subtitle">Параллельдік есептеулердің теориялық негіздері</p>
+                
+                <div class="theory-grid">
+                    <div class="theory-card">
+                        <div class="theory-icon">
+                            <i class="fas fa-history"></i>
+                        </div>
+                        <h3 class="theory-title">MPI Тарихы</h3>
+                        <p class="theory-desc">MPI стандартының даму тарихы, негізгі нұсқалары</p>
+                        <button class="btn btn-outline theory-btn" data-theory="history">
+                            <i class="fas fa-book-open"></i> Оқу
+                        </button>
+                    </div>
+
+                    <div class="theory-card">
+                        <div class="theory-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3 class="theory-title">Архитектура</h3>
+                        <p class="theory-desc">MPI архитектурасы, процесстер, коммуникаторлар</p>
+                        <button class="btn btn-outline theory-btn" data-theory="architecture">
+                            <i class="fas fa-book-open"></i> Оқу
+                        </button>
+                    </div>
+
+                    <div class="theory-card">
+                        <div class="theory-icon">
+                            <i class="fas fa-exchange-alt"></i>
+                        </div>
+                        <h3 class="theory-title">Хабар алмасу</h3>
+                        <p class="theory-desc">P2P коммуникация, коллективті операциялар</p>
+                        <button class="btn btn-outline theory-btn" data-theory="communication">
+                            <i class="fas fa-book-open"></i> Оқу
+                        </button>
+                    </div>
+
+                    <div class="theory-card">
+                        <div class="theory-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3 class="theory-title">Заңдар</h3>
+                        <p class="theory-desc">Амдал заңы, Густавсон заңы, масштабтау</p>
+                        <button class="btn btn-outline theory-btn" data-theory="laws">
+                            <i class="fas fa-book-open"></i> Оқу
+                        </button>
+                    </div>
+                </div>
+
+                <div class="theory-content" id="theoryContent">
+                    <!-- Теоретический материал будет загружен здесь -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Об АТУ -->
+        <section id="about-section" class="section">
+            <div class="container">
+                <div class="about-header">
+                    <h2 class="section-title">Алматы технологиялық университеті (АТУ)</h2>
+                    <p class="section-subtitle">Технологиялардың болашағы - Алматыда</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-university"></i>
+                            <h3>АТУ</h3>
+                            <p>Алматы технологиялық университеті</p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text">
+                        <h3>Алматы технологиялық университеті туралы</h3>
+                        <p>Алматы технологиялық университеті - Қазақстанның алдыңғы қатарлы техникалық жоғары оқу орындарының бірі. Технологиялық білім берудің лидері.</p>
+                        
+                        <div class="about-features">
+                            <div class="feature">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <h4>12+ факультет</h4>
+                                    <p>Технологиялық бағыттар</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature">
+                                <i class="fas fa-users"></i>
+                                <div>
+                                    <h4>20,000+ студент</h4>
+                                    <p>Оқу және магистратура</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature">
+                                <i class="fas fa-flask"></i>
+                                <div>
+                                    <h4>60+ зертхана</h4>
+                                    <p>Ғылыми-зерттеу орталықтары</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature">
+                                <i class="fas fa-globe"></i>
+                                <div>
+                                    <h4>50+ ел</h4>
+                                    <p>Халықаралық серіктестік</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="atu-departments">
+                            <h4>Негізгі факультеттер:</h4>
+                            <ul>
+                                <li>Ақпараттық технологиялар факультеті</li>
+                                <li>Компьютерлік инженерия факультеті</li>
+                                <li>Электроника және автоматтандыру факультеті</li>
+                                <li>Энергетика факультеті</li>
+                                <li>Құрылыс инженериясы факультеті</li>
+                                <li>Машина жасау факультеті</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="contact-info">
+                            <h4>Байланыс ақпараты:</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Алматы, Қазақстан</p>
+                            <p><i class="fas fa-phone"></i> +7 (727) 123-45-67</p>
+                            <p><i class="fas fa-envelope"></i> info@atu-almaty.edu.kz</p>
+                            <p><i class="fas fa-globe"></i> www.atu-almaty.edu.kz</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="atu-mission">
+                    <h3>АТУ Миссиясы</h3>
+                    <p>"Біздің миссиямыз - инновациялық технологиялар саласында білім беру, ғылыми зерттеулер жүргізу және заманауи технологияларды дамытуға үлес қосу."</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <i class="fas fa-university"></i>
+                        <div>
+                            <h3>АТУ</h3>
+                            <p>Алматы технологиялық университеті</p>
+                        </div>
+                    </div>
+                    <p class="footer-motto">Технологиялардың болашағы - Алматыда</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Платформа</h4>
+                        <a href="#home" data-section="home">Басты бет</a>
+                        <a href="#modules" data-section="modules">Модульдер</a>
+                        <a href="#compiler" data-section="compiler">Компилятор</a>
+                        <a href="#theory" data-section="theory">Теория</a>
+                        <a href="#about" data-section="about">АТУ туралы</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Алматы технологиялық университеті</h4>
+                        <a href="#">Факультеттер</a>
+                        <a href="#">Қабылдау</a>
+                        <a href="#">Ғылыми жұмыстар</a>
+                        <a href="#">Халықаралық байланыстар</a>
+                        <a href="#">Карьера орталығы</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Байланыс</h4>
+                        <a href="#"><i class="fas fa-phone"></i> +7 (727) 123-45-67</a>
+                        <a href="#"><i class="fas fa-envelope"></i> info@atu-almaty.edu.kz</a>
+                        <a href="#"><i class="fas fa-map-marker-alt"></i> Алматы, Қазақстан</a>
+                        <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 Алматы технологиялық университеті. Барлық құқықтар қорғалған.</p>
+                <p>Параллельдік есептеулер және бұлттық технологиялар курсы</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-university"></i> Жүйеге кіру</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="username">Пайдаланушы аты:</label>
+                        <input type="text" id="username" class="form-control" placeholder="Студенттік нөмір" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Құпия сөз:</label>
+                        <input type="password" id="password" class="form-control" placeholder="Құпия сөз" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fas fa-sign-in-alt"></i> Кіру
+                    </button>
+                    <p class="login-note">
+                        <small>Тек Алматы технологиялық университетінің студенттері мен оқытушылары</small>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Загрузка -->
+    <div class="loader" id="loader">
+        <div class="loader-spinner"></div>
+        <p>Платформа жүктелуде...</p>
+    </div>
+
+    <!-- Скрипты -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
